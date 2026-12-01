@@ -360,9 +360,9 @@
 .past-events-instagram {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 1.25rem;
   width: 100%;
-  max-width: 102rem;
+  max-width: 78rem;
   margin: 2.5rem auto 0;
   text-align: left;
 }
@@ -371,25 +371,26 @@
   min-width: 0;
   overflow: hidden;
   border: 1px solid #dbdde0;
-  border-radius: .35rem;
+  border-radius: .2rem;
   background: #fff;
-  box-shadow: 0 .5rem 1.5rem rgba(31, 42, 54, .08);
-  font-size: 1.35rem;
+  box-shadow: 0 .35rem 1rem rgba(31, 42, 54, .06);
+  font-size: 1.2rem;
   line-height: 1.45;
   transition: box-shadow .2s ease, transform .2s ease;
 }
 
 .instagram-post-card:hover {
-  box-shadow: 0 .75rem 2rem rgba(31, 42, 54, .14);
-  transform: translateY(-3px);
+  border-color: #c4a3a9;
+  box-shadow: 0 .55rem 1.4rem rgba(31, 42, 54, .11);
+  transform: translateY(-2px);
 }
 
 .instagram-post-header {
   display: flex;
-  min-height: 6.5rem;
+  min-height: 4.2rem;
   align-items: center;
   justify-content: space-between;
-  padding: 1rem;
+  padding: .65rem .8rem;
 }
 
 .instagram-profile {
@@ -413,36 +414,12 @@
 
 .instagram-profile strong {
   color: #252a30;
-  font-size: 1.3rem;
+  font-size: 1.15rem;
 }
 
 .instagram-profile div span {
   color: #69727c;
-  font-size: 1.1rem;
-}
-
-.instagram-avatar {
-  display: flex;
-  width: 4.2rem;
-  height: 4.2rem;
-  flex: 0 0 4.2rem;
-  align-items: center;
-  justify-content: center;
-  border: .25rem solid #fff;
-  border-radius: 50%;
-  background: linear-gradient(135deg, #ba0c2f 15%, #e55a32 55%, #e8b84a);
-  box-shadow: 0 0 0 .15rem #ba0c2f;
-  color: #fff;
-  font-family: Arial, sans-serif;
-  font-size: 1.1rem;
-  font-weight: 800;
-}
-
-.instagram-more {
-  margin-left: .75rem;
-  color: #252a30;
-  font-size: 1.2rem;
-  letter-spacing: .08em;
+  font-size: 1rem;
 }
 
 .instagram-post-image {
@@ -465,43 +442,26 @@
 }
 
 .instagram-post-details {
-  padding: 1rem;
-}
-
-.instagram-actions {
-  display: flex;
-  align-items: center;
-  gap: 1.2rem;
-  margin-bottom: .8rem;
-  color: #252a30;
-  font-family: Arial, sans-serif;
-  font-size: 2.2rem;
-  line-height: 1;
-}
-
-.instagram-heart {
-  font-size: 2.6rem;
-}
-
-.instagram-save {
-  margin-left: auto;
-  font-size: 2.4rem;
+  padding: .8rem;
 }
 
 .instagram-post-details p {
-  margin: 0 0 .75rem;
-  font-size: 1.25rem;
+  margin: 0 0 .55rem;
+  font-size: 1.1rem;
   line-height: 1.5;
 }
 
-.instagram-post-details p strong {
-  margin-right: .35rem;
+.instagram-post-caption strong {
+  display: block;
+  margin: 0 0 .25rem;
   color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
 }
 
 .instagram-post-details > a {
   color: #ba0c2f;
-  font-size: 1.15rem;
+  font-size: 1.05rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -838,6 +798,7 @@
 
   .past-events-instagram {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 52rem;
   }
 
   .about-mission-image {
@@ -879,6 +840,7 @@
 
   .past-events-instagram {
     grid-template-columns: 1fr;
+    max-width: 34rem;
   }
 
   .jumbotron #page-title {
