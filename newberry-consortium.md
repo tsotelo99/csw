@@ -18,7 +18,7 @@ css: about.css
       <p>Since then, faculty and students have used the consortium’s annual workshops, institutes, conferences, and fellowships to build research networks and pursue new scholarship in American Indian and Indigenous studies.</p>
       <p>Through this partnership, UNM scholars have gained access to the Newberry Library’s collections and the resources of the D’Arcy McNickle Center.</p>
     </div>
-    <img class="about-mission-image" src="{{ site.baseurl }}/assets/images/csw-images/los-fresnos-view.jpg" alt="Southwest landscape representing research and borderlands study">
+    <img class="about-mission-image" src="{{ site.baseurl }}/assets/images/csw-images/ncais-acoma-2019.jpg" alt="Community members gathered outside adobe buildings at Acoma Pueblo">
   </section>
 
   <section aria-labelledby="about-title" class="about-history">

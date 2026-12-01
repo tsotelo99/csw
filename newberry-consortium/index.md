@@ -16,9 +16,8 @@ css: about.css
       <h2 id="mission-title">Research, collaboration, and Indigenous scholarship</h2>
       <p>The University of New Mexico joined the Newberry Library Consortium in American Indian Studies (NCAIS) in 2010. Since then, faculty and students have benefited from the consortium’s workshops, institutes, conferences, fellowships, and access to the Newberry Library’s exceptional collections in American Indian and Indigenous studies.</p>
       <p>NCAIS supports a community of scholars, graduate students, and researchers across member institutions. Through sustained programming and collaborative opportunities, it creates time and space for intellectual exchange, training, and scholarly development.</p>
-      <a class="about-button" href="{{ site.baseurl }}/newberry-consortium/fellowships">Explore fellowships <span aria-hidden="true">→</span></a>
     </div>
-    <img class="about-mission-image" src="{{ site.baseurl }}/assets/images/csw-images/los-fresnos-view.jpg" alt="Southwest landscape representative of borderlands and Indigenous scholarship">
+    <img class="about-mission-image" src="{{ site.baseurl }}/assets/images/csw-images/ncais-acoma-2019.jpg" alt="Community members gathered outside adobe buildings at Acoma Pueblo">
   </section>
 
   <section aria-labelledby="opportunities-title" class="about-people">
