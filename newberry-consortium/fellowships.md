@@ -15,7 +15,6 @@ css: about.css
       <p class="about-eyebrow">Support</p>
       <h2 id="fellowships-title">Research support for graduate students and early-career scholars</h2>
       <p>NCAIS offers research and professional development opportunities for scholars working with Indigenous communities and historical inquiry in American Indian and Indigenous studies.</p>
-      <a class="about-button" href="{{ site.baseurl }}/newberry-consortium/">Return to NCAIS <span aria-hidden="true">→</span></a>
     </div>
     <img class="about-mission-image ncais-fellowship-image" src="{{ site.baseurl }}/assets/images/csw-images/evening-mesa-de-los-viejos_1_orig.jpg" alt="Southwest landscape connected to community-based research and Indigenous scholarship">
   </section>

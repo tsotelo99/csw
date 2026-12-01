@@ -15,7 +15,6 @@ css: about.css
       <p class="about-eyebrow">Faculty</p>
       <h2 id="faculty-title">Professional exchange and research access</h2>
       <p>NCAIS connects UNM faculty with a wider scholarly community working in Indigenous history, Native studies, and borderlands.</p>
-      <a class="about-button" href="{{ site.baseurl }}/newberry-consortium/">Return to NCAIS <span aria-hidden="true">→</span></a>
     </div>
     <aside class="ncais-faculty-highlight">
       <img class="ncais-faculty-image" src="{{ site.baseurl }}/assets/images/csw-images/andy-young-2.jpg" alt="Faculty and scholars in conversation amid Southwest scholarship">
