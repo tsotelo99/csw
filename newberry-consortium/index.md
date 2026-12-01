@@ -3,7 +3,7 @@ title: Newberry Library Consortium in American Indian Studies
 layout: unm-base
 header-image: /assets/images/banners/bryce-wash.jpg
 header-title: Newberry Library Consortium<br>in American Indian Studies
-header-text: UNM faculty and students can access workshops, institutes, conferences, fellowships, and the Newberry Library’s remarkable Indigenous collections.
+header-text: <span class="newberry-consortium-header-text">UNM faculty and students can access workshops, institutes, conferences, fellowships, and the Newberry Library’s remarkable Indigenous collections.</span>
 header-height: 24rem
 background-position: center 55%
 css: about.css
