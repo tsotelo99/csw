@@ -118,7 +118,7 @@
 #page #nav .navbar-nav {
   display: flex;
   flex-wrap: wrap;
-  gap: .35rem;
+  gap: 1rem;
   justify-content: center;
   float: none;
   margin: 0 auto;
