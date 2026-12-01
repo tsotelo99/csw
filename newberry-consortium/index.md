@@ -20,6 +20,14 @@ css: about.css
     <img class="about-mission-image" src="{{ site.baseurl }}/assets/images/csw-images/ncais-acoma-2019.jpg" alt="Community members gathered outside adobe buildings at Acoma Pueblo">
   </section>
 
+  <section aria-labelledby="history-title" class="about-history">
+    <p class="about-eyebrow">About the consortium</p>
+    <h2 id="history-title">A long-standing research community</h2>
+    <p>In June 2008, the Newberry inaugurated a new Consortium in American Indian Studies. NCAIS began accepting members in the summer and launched its programs in July 2009.</p>
+    <p>The consortium draws on the Newberry’s world-renowned collections in American Indian and Indigenous studies and supports a rich array of programmatic opportunities.</p>
+    <p>The Newberry is an independent research library in Chicago with an exceptional collection of rare books, maps, music, manuscripts, and other printed materials spanning six centuries. Its staff provides award-winning service and supports a broad range of research, teaching, and public programming.</p>
+  </section>
+
   <section aria-labelledby="opportunities-title" class="about-people">
     <p class="about-eyebrow">Opportunities</p>
     <h2 id="opportunities-title">What the consortium offers</h2>
@@ -53,13 +61,5 @@ css: about.css
         </div>
       </article>
     </div>
-  </section>
-
-  <section aria-labelledby="history-title" class="about-history">
-    <p class="about-eyebrow">About the consortium</p>
-    <h2 id="history-title">A long-standing research community</h2>
-    <p>In June 2008, the Newberry inaugurated a new Consortium in American Indian Studies. NCAIS began accepting members in the summer and launched its programs in July 2009.</p>
-    <p>The consortium draws on the Newberry’s world-renowned collections in American Indian and Indigenous studies and supports a rich array of programmatic opportunities.</p>
-    <p>The Newberry is an independent research library in Chicago with an exceptional collection of rare books, maps, music, manuscripts, and other printed materials spanning six centuries. Its staff provides award-winning service and supports a broad range of research, teaching, and public programming.</p>
   </section>
 </div>
