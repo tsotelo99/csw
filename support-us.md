@@ -29,6 +29,6 @@ Centers rely on the public's support to put together programs for students, facu
 
 As our graduate students publish work and build scholarly communities, they advance the field in important ways. Please help the Center for the Southwest support the professional development of students of the U.S. Southwest and its borderlands as tehy conduct work in archives and present conference papers. 
 
-If you are interested in joining the Center's community, join our email list to receive notifications about upcoming events. 
+If you are interested in joining the Center's community, join our email list to receive notifications about upcoming events.
 
 </div>
