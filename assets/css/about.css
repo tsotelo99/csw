@@ -94,6 +94,20 @@
   line-height: 1.7;
 }
 
+.support-page {
+  max-width: 120rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 5vw, 5rem) 0;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.support-page h1,
+.support-page h2,
+.support-page h3,
+.support-page p {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
 .about-page h2,
 .about-page h3,
 .about-page p {

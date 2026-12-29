@@ -1,8 +1,14 @@
 ---
 title: Support Us
 layout: unm-base
-header-image: assets/images/banners/bryce-wash.jpg
+header-image: /assets/images/banners/bryce-wash.jpg
+header-title: Support Us
+header-height: 24rem
+background-position: center 55%
+css: about.css
 ---
+
+<div class="about-page support-page">
 
 # Support the Center for the Southwest
 
@@ -24,3 +30,5 @@ Centers rely on the public's support to put together programs for students, facu
 As our graduate students publish work and build scholarly communities, they advance the field in important ways. Please help the Center for the Southwest support the professional development of students of the U.S. Southwest and its borderlands as tehy conduct work in archives and present conference papers. 
 
 If you are interested in joining the Center's community, join our email list to receive notifications about upcoming events. 
+
+</div>
