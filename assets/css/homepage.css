@@ -268,6 +268,11 @@ body.homepage #main .main-content-container {
   transition: box-shadow .2s ease, border-color .2s ease, transform .2s ease;
 }
 
+.save-the-date {
+  width: 50%;
+  margin: 0 auto;
+}
+
 .side-event:hover {
   border-color: #ba0c2f;
   box-shadow: 0 .5rem 1.5rem rgba(36, 42, 48, .1);
@@ -381,5 +386,9 @@ body.homepage #lower {
   .home-events {
     padding-right: 1rem;
     padding-left: 1rem;
+  }
+
+  .save-the-date {
+    width: 100%;
   }
 }

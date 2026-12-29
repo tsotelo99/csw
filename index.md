@@ -17,7 +17,7 @@ css: homepage.css
       <h2 id="upcoming-events-heading">Upcoming Events</h2>
       <p>Join the conversation through lectures, workshops, and community programs.</p>
     </div>
-    <article class="side-event">
+    <article class="side-event save-the-date">
       <a class="side-event-flyer" href="{{ '/assets/images/fliers/2027-horn-lecture.png' | relative_url }}">
         <img src="{{ '/assets/images/fliers/2027-horn-lecture.png' | relative_url }}" alt="2027 C. Ruth and Calvin P. Horn Lecture flyer for Dr. Rachel St. John">
       </a>
