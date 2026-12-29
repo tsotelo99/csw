@@ -95,9 +95,6 @@
 }
 
 .support-page {
-  max-width: 120rem;
-  margin: 0 auto;
-  padding: clamp(3rem, 5vw, 5rem) 0;
   font-family: Georgia, "Times New Roman", serif;
 }
 

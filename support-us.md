@@ -8,7 +8,7 @@ background-position: center 55%
 css: about.css
 ---
 
-<div class="about-page support-page">
+<div class="about-page support-page" markdown="1">
 
 # Support the Center for the Southwest
 
