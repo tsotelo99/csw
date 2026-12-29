@@ -123,6 +123,60 @@ css: about.css
           <a href="https://www.instagram.com/p/DU4EIMkikMv/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
         </div>
       </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Program highlight</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/cntrsw_unm/p/DehiF1kKXO8/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Dr. Laura Hooton lecture">
+          <img src="{{ '/assets/images/instagram/DehiF1kKXO8.jpg' | relative_url }}" alt="Dr. Laura Hooton talk flyer">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Dr. Laura Hooton</strong> A lecture on <em>Little Liberia: A Dream of Black Freedom in the US-Mexico Borderlands</em>.</p>
+          <a href="https://www.instagram.com/cntrsw_unm/p/DehiF1kKXO8/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Horn Lecture</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/p/DWUO1hblKsI/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Horn Lecture reminder">
+          <img src="{{ '/assets/images/instagram/DWUO1hblKsI.jpg' | relative_url }}" alt="Horn Lecture event reminder">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Horn Lecture reminder</strong> An invitation to join the Center for the Southwest for the annual Horn Lecture.</p>
+          <a href="https://www.instagram.com/p/DWUO1hblKsI/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Program highlight</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/p/DHGu0z7MERV/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Dr. Lina-Maria Murillo talk">
+          <img src="{{ '/assets/images/instagram/DHGu0z7MERV.jpg' | relative_url }}" alt="Dr. Lina-Maria Murillo talk on Fighting for Control">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Dr. Lina-Maria Murillo</strong> A talk on <em>Fighting for Control: Reproductive Care, Race, and Power in the U.S.-Mexico Borderlands</em>.</p>
+          <a href="https://www.instagram.com/p/DHGu0z7MERV/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
     </div>
   </section>
 </div>

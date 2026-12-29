@@ -370,18 +370,19 @@
 .instagram-post-card {
   min-width: 0;
   overflow: hidden;
-  border: 1px solid #dbdde0;
+  border: 1px solid #d7b7bd;
+  border-top: .35rem solid #ba0c2f;
   border-radius: .2rem;
   background: #fff;
-  box-shadow: 0 .35rem 1rem rgba(31, 42, 54, .06);
+  box-shadow: 0 .35rem 1rem rgba(186, 12, 47, .09);
   font-size: 1.2rem;
   line-height: 1.45;
   transition: box-shadow .2s ease, transform .2s ease;
 }
 
 .instagram-post-card:hover {
-  border-color: #c4a3a9;
-  box-shadow: 0 .55rem 1.4rem rgba(31, 42, 54, .11);
+  border-color: #ba0c2f;
+  box-shadow: 0 .55rem 1.4rem rgba(186, 12, 47, .16);
   transform: translateY(-2px);
 }
 
@@ -391,6 +392,8 @@
   align-items: center;
   justify-content: space-between;
   padding: .65rem .8rem;
+  border-bottom: 1px solid #ead9dc;
+  background: #fff8f9;
 }
 
 .instagram-profile {
@@ -424,7 +427,7 @@
 
 .instagram-post-image {
   display: block;
-  aspect-ratio: 1;
+  height: clamp(22rem, 30vw, 28rem);
   overflow: hidden;
   background: #f3f1ed;
 }
@@ -433,7 +436,7 @@
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: transform .35s ease;
 }
 
