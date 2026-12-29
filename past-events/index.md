@@ -13,7 +13,7 @@ css: about.css
   <section aria-labelledby="past-events-title" class="about-history">
     <p class="about-eyebrow">From the archive</p>
     <h2 id="past-events-title">Programs and gatherings</h2>
-    <p class="about-history-summary">Explore highlights from past programs and gatherings.</p>
+    <p class="about-history-summary">Explore highlights from past events.</p>
 
     <div class="past-events-instagram">
       <article class="instagram-post-card">
