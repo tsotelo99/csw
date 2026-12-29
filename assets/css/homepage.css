@@ -269,7 +269,7 @@ body.homepage #main .main-content-container {
 }
 
 .save-the-date {
-  width: 50%;
+  width: 25%;
   margin: 0 auto;
 }
 
@@ -389,6 +389,6 @@ body.homepage #lower {
   }
 
   .save-the-date {
-    width: 100%;
+    width: 50%;
   }
 }
