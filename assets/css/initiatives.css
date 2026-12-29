@@ -2,6 +2,12 @@
 
 .initiatives-page {
   color: #28313a;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.jumbotron #page-title,
+.jumbotron #page-subtitle {
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .jumbotron #page-subtitle {
@@ -9,16 +15,7 @@
   margin-right: auto;
   margin-left: auto;
   padding: 0 1.5rem;
-  font-size: 1.4rem;
-}
-
-.jumbotron {
-  background-color: #182732;
-  background-image: none !important;
-}
-
-.jumbotron::before {
-  background: none;
+  font-size: 1.5rem;
 }
 
 .initiatives-intro {
