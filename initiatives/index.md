@@ -1,7 +1,7 @@
 ---
 title: Initiatives
 layout: unm-base
-header-image: /assets/images/banners/red-canyon.jpg
+header-image: /assets/images/banners/bartlett-arizona.jpg
 header-title: Initiatives
 header-text: Long-term research, student, and community-facing work across the Southwest, borderlands, Native America, and regional environments.
 header-height: 24rem
