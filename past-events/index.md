@@ -69,6 +69,60 @@ css: about.css
           <a href="https://www.instagram.com/p/DP9zZyjEv4E/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
         </div>
       </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Program highlight</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/p/DPhRGDnEQzR/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Collective Memories and Mexican American Civil Rights">
+          <img src="{{ '/assets/images/instagram/DPhRGDnEQzR.jpg' | relative_url }}" alt="Collective Memories and Mexican American Civil Rights presentation poster">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Collective memories</strong> A presentation exploring Mexican American civil rights and community history.</p>
+          <a href="https://www.instagram.com/p/DPhRGDnEQzR/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Program highlight</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/p/Db81N0kKVVg/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Seminar in Borderlands History">
+          <img src="{{ '/assets/images/instagram/Db81N0kKVVg.jpg' | relative_url }}" alt="Seminar in Borderlands History flyer">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Borderlands history</strong> A graduate seminar engaging scholarship on borderlands and regional histories.</p>
+          <a href="https://www.instagram.com/p/Db81N0kKVVg/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="instagram-post-card">
+        <header class="instagram-post-header">
+          <div class="instagram-profile">
+            <div>
+              <strong>cntrsw_unm</strong>
+              <span>Program highlight</span>
+            </div>
+          </div>
+        </header>
+        <a class="instagram-post-image" href="https://www.instagram.com/p/DU4EIMkikMv/" target="_blank" rel="noopener noreferrer" aria-label="View Instagram post: Graduate Showcase for Works-In-Progress">
+          <img src="{{ '/assets/images/instagram/DU4EIMkikMv.jpg' | relative_url }}" alt="Graduate Showcase for Works-In-Progress event poster">
+        </a>
+        <div class="instagram-post-details">
+          <p class="instagram-post-caption"><strong>Graduate research showcase</strong> A program celebrating interdisciplinary, gendered, and creative graduate work.</p>
+          <a href="https://www.instagram.com/p/DU4EIMkikMv/" target="_blank" rel="noopener noreferrer">View on Instagram <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
     </div>
   </section>
 </div>
