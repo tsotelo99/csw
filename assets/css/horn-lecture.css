@@ -1,15 +1,27 @@
 @import "about.css";
 
+.jumbotron #page-title,
+.jumbotron #page-subtitle {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
 .jumbotron #page-subtitle {
   max-width: 76rem;
   margin-right: auto;
   margin-left: auto;
   padding: 0 1.5rem;
-  font-size: 1.4rem;
+  font-size: 1.5rem;
 }
 
 .horn-lecture-page {
   color: #28313a;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+.horn-lecture-page *,
+.horn-lecture-page *::before,
+.horn-lecture-page *::after {
+  font-family: Georgia, "Times New Roman", serif;
 }
 
 .horn-about-intro {
