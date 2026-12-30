@@ -3,7 +3,7 @@ title: NCAIS Participants
 layout: unm-base
 permalink: /newberry-consortium/participants/
 header-image: /assets/images/banners/bryce-wash.jpg
-header-title: NCAIS<br>Past Participants
+header-title: NCAIS Past Participants
 header-text: Past UNM graduate student and faculty participation in Newberry Consortium in American Indian Studies programs.
 header-height: 24rem
 background-position: center 55%
