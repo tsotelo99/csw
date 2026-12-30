@@ -28,37 +28,39 @@ css: about.css
     <p>The Newberry is an independent research library in Chicago with an exceptional collection of rare books, maps, music, manuscripts, and other printed materials spanning six centuries. Its staff provides award-winning service and supports a broad range of research, teaching, and public programming.</p>
   </section>
 
-  <section aria-labelledby="opportunities-title" class="about-people">
+  <section aria-labelledby="opportunities-title" class="ncais-opportunity-links">
     <p class="about-eyebrow">Opportunities</p>
-    <h2 id="opportunities-title">What the consortium offers</h2>
-    <div class="about-team-grid">
-      <article class="about-person">
-        <div class="about-person-details">
-          <h3>Fellowships</h3>
-          <p class="about-person-title">Support for graduate students and faculty engaged in research, teaching, and collaboration.</p>
-          <a class="about-person-link" href="{{ site.baseurl }}/newberry-consortium/fellowships">Learn more <span aria-hidden="true">→</span></a>
-        </div>
+    <h2 id="opportunities-title">Explore NCAIS</h2>
+    <div class="ncais-opportunity-grid">
+      <article class="ncais-opportunity-card">
+        <a href="{{ site.baseurl }}/newberry-consortium/fellowships">
+          <img src="{{ site.baseurl }}/assets/images/csw-images/evening-mesa-de-los-viejos_1_orig.jpg" alt="Southwest landscape">
+          <div class="ncais-opportunity-copy">
+            <p class="ncais-opportunity-type">Support</p>
+            <h3>Fellowships</h3>
+            <span class="ncais-opportunity-action">Explore fellowships <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
       </article>
-      <article class="about-person">
-        <div class="about-person-details">
-          <h3>Faculty</h3>
-          <p class="about-person-title">Professional exchange, research access, and opportunities to connect with a wider scholarly community.</p>
-          <a class="about-person-link" href="{{ site.baseurl }}/newberry-consortium/faculty">View opportunities <span aria-hidden="true">→</span></a>
-        </div>
+      <article class="ncais-opportunity-card">
+        <a href="{{ site.baseurl }}/newberry-consortium/faculty">
+          <img src="{{ site.baseurl }}/assets/images/csw-images/andy-young-2.jpg" alt="Faculty and scholars in conversation">
+          <div class="ncais-opportunity-copy">
+            <p class="ncais-opportunity-type">Community</p>
+            <h3>Faculty</h3>
+            <span class="ncais-opportunity-action">View faculty <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
       </article>
-      <article class="about-person">
-        <div class="about-person-details">
-          <h3>Participants</h3>
-          <p class="about-person-title">Workshops, institutes, and conferences that build networks across institutions and fields.</p>
-          <a class="about-person-link" href="{{ site.baseurl }}/newberry-consortium/participants">Meet participants <span aria-hidden="true">→</span></a>
-        </div>
-      </article>
-      <article class="about-person">
-        <div class="about-person-details">
-          <h3>Collections</h3>
-          <p class="about-person-title">Access to the Newberry’s world-renowned materials in American Indian and Indigenous studies.</p>
-          <a class="about-person-link" href="https://www.newberry.org/">Visit the library <span aria-hidden="true">→</span></a>
-        </div>
+      <article class="ncais-opportunity-card">
+        <a href="{{ site.baseurl }}/newberry-consortium/participants">
+          <img src="{{ site.baseurl }}/assets/images/csw-images/ncais-acoma-2019.jpg" alt="Community gathering at Acoma Pueblo">
+          <div class="ncais-opportunity-copy">
+            <p class="ncais-opportunity-type">Archive</p>
+            <h3>Past Participants</h3>
+            <span class="ncais-opportunity-action">Meet past participants <span aria-hidden="true">→</span></span>
+          </div>
+        </a>
       </article>
     </div>
   </section>

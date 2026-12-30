@@ -44,4 +44,94 @@ css: about.css
       </div>
     </div>
   </section>
+
+  <section aria-labelledby="faculty-roster-title" class="ncais-faculty-roster">
+    <div class="ncais-section-inner">
+      <p class="about-eyebrow">NCAIS faculty</p>
+      <h2 id="faculty-roster-title">Faculty</h2>
+      <div class="ncais-faculty-departments">
+        <article>
+          <h3><a href="http://www.unm.edu/~amstudy/">American Studies</a></h3>
+          <ul>
+            <li><a href="http://www.unm.edu/~amstudy/denetdale.shtml">Jennifer Denetdale</a></li>
+            <li><a href="http://americanstudies.unm.edu/people/faculty/brandzel.html">Amy Branzel</a></li>
+            <li><a href="http://www.unm.edu/~amstudy/alyoshagoldstein07.shtml">Alyosha Goldstein</a></li>
+            <li><a href="http://www.unm.edu/~amstudy/lubin07.shtml">Alex Lubin</a></li>
+            <li><a href="http://www.unm.edu/~amstudy/vizenor07.shtml">Gerald Vizenor</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://www.unm.edu/~anthro/">Anthropology</a></h3>
+          <ul>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_patricia_crown.html">Patricia Crown</a></li>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_debenport_erin.html">Erin Debenport</a></li>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_david_dinwoodie.html">David Dinwoodie</a></li>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_les_field.html">Les Field</a></li>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_suzanne_oakdale.html">Suzanne Oakdale</a></li>
+            <li><a href="http://www.unm.edu/~anthro/people_faculty_beverly_singer.html">Beverly Singer</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://english.unm.edu/">English</a></h3>
+          <ul>
+            <li><a href="http://english.unm.edu/people/faculty/jesse-aleman.html">Jesse Aleman</a></li>
+            <li><a href="http://english.unm.edu/people/faculty/luci-tapahonso.html">Lucy Tapahonso</a></li>
+            <li><a href="http://english.unm.edu/people/faculty/kathleen-washburn.html">Kathleen Washburn</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://finearts.unm.edu/">College of Fine Arts</a></h3>
+          <ul>
+            <li><a href="http://art.unm.edu/people/faculty/szabo.joyce.html">Joyce Szabo</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://www.unm.edu/~hist/">History</a></h3>
+          <ul>
+            <li><a href="http://www.unm.edu/~hist/faculty/bieber_judy.html">Judy Beiber</a></li>
+            <li><a href="http://www.unm.edu/~hist/faculty/cahill_cathleen.html">Cathleen Cahill</a></li>
+            <li><a href="http://www.unm.edu/~hist/faculty/connell_szasz_margaret.html">Margaret Connell-Szasz</a></li>
+            <li><a href="http://www.unm.edu/~hist/faculty/gauderman_kimberley.html">Kimberly Guaderman</a></li>
+            <li><a href="http://www.unm.edu/~hist/faculty/truett_samuel.html">Sam Truett</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://lawschool.unm.edu/">Law School</a></h3>
+          <ul>
+            <li><a href="http://lawschool.unm.edu/faculty/creel/index.php">Barbara Creel</a></li>
+            <li><a href="http://lawschool.unm.edu/faculty/fritz/index.php">Chris Fritz</a></li>
+            <li><a href="http://lawschool.unm.edu/faculty/lavelle/index.php">John LaVelle</a></li>
+            <li><a href="http://lawschool.unm.edu/faculty/valencia-weber/index.php">Gloria Valencia-Weber</a></li>
+            <li><a href="http://lawschool.unm.edu/faculty/zuni-cruz/index.php">Christine Zuni-Cruz</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://www.unm.edu/~linguist/faculty.html">Linguistics</a></h3>
+          <ul>
+            <li><a href="http://www.unm.edu/~axelrod/">Melissa Axelrod</a></li>
+            <li>Paul R. Platero</li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://nas.unm.edu/">Native American Studies</a></h3>
+          <ul>
+            <li><a href="http://nas.unm.edu/faculty.html#top">Greg Cajete</a></li>
+            <li><a href="http://nas.unm.edu/faculty.html#top">Lloyd Lee</a></li>
+            <li><a href="http://nas.unm.edu/faculty.html#top">Tiffany Lee</a></li>
+            <li><a href="http://nas.unm.edu/faculty.html#top">Robin Minthorn</a></li>
+            <li><a href="http://nas.unm.edu/faculty.html#top">Leola Tsinnajinnie</a></li>
+          </ul>
+        </article>
+        <article>
+          <h3><a href="http://library.unm.edu/">University Libraries</a></h3>
+          <ul>
+            <li><a href="http://library.unm.edu/about/inlp.php">Paulita Aguilar</a></li>
+            <li>Mike Kelly</li>
+            <li><a href="http://library.unm.edu/about/inlp.php">Sarah R. Kostelecky</a></li>
+            <li>Mary Alice Tsosie</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
 </div>

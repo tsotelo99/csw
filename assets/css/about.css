@@ -695,6 +695,58 @@
   background: #f7f7f7;
 }
 
+.ncais-fellowship-details {
+  padding: clamp(3.5rem, 6vw, 5.5rem) 0;
+}
+
+.ncais-fellowship-details > .ncais-section-inner {
+  width: min(100% - 3rem, 120rem);
+  margin: 0 auto;
+}
+
+.ncais-fellowship-group-title {
+  margin: 2.5rem 0 1.25rem;
+  padding-bottom: .75rem;
+  border-bottom: 2px solid #ba0c2f;
+  color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2.2rem, 3vw, 3rem);
+}
+
+.ncais-fellowship-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.ncais-fellowship-card {
+  padding: 2rem;
+  border: 1px solid #e3e1dd;
+  border-top: .35rem solid #ba0c2f;
+  background: #fff;
+}
+
+.ncais-fellowship-card h4 {
+  margin: 0 0 1rem;
+  color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  line-height: 1.25;
+}
+
+.ncais-fellowship-card p {
+  margin: 0 0 1.25rem;
+  font-size: 1.5rem;
+  line-height: 1.6;
+}
+
+.ncais-fellowship-card a {
+  color: #ba0c2f;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
 .ncais-fellowship-pathways h2,
 .ncais-faculty-practice h2 {
   margin: 0 auto 2.5rem;
@@ -786,6 +838,62 @@
   background: #fff;
 }
 
+.ncais-faculty-roster {
+  padding: clamp(3.5rem, 6vw, 5.5rem) 2rem;
+  background: #fff;
+}
+
+.ncais-faculty-roster > .ncais-section-inner {
+  width: 100%;
+  max-width: 120rem;
+  margin: 0 auto;
+}
+
+.ncais-faculty-departments {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.ncais-faculty-departments article {
+  padding: 1.75rem;
+  border-top: 2px solid #ba0c2f;
+  background: #f7f7f7;
+}
+
+.ncais-faculty-departments h3 {
+  margin: 0 0 1rem;
+  color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.9rem;
+}
+
+.ncais-faculty-departments h3 a {
+  color: #ba0c2f;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+
+.ncais-faculty-departments ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  font-size: 1.45rem;
+  line-height: 1.6;
+}
+
+.ncais-faculty-departments li {
+  margin-bottom: .35rem;
+}
+
+.ncais-faculty-departments li a {
+  color: #28313a;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .15em;
+}
+
 .ncais-faculty-index {
   display: block;
   margin-bottom: 1rem;
@@ -793,6 +901,134 @@
   font-size: 1.1rem;
   font-weight: 800;
   letter-spacing: .1em;
+}
+
+.ncais-participants {
+  width: min(100% - 3rem, 110rem);
+  margin: 0 auto;
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+}
+
+.ncais-participants-intro {
+  margin-bottom: 3rem;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.ncais-participant-program {
+  margin: 0 0 2.5rem;
+  padding: 2rem;
+  border-left: .35rem solid #ba0c2f;
+  background: #f7f7f7;
+}
+
+.ncais-participant-program h3 {
+  margin: 0 0 1.25rem;
+  color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 2.5vw, 2.6rem);
+}
+
+.ncais-participant-program h3 a {
+  color: #ba0c2f;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: .2em;
+}
+
+.ncais-participant-program p {
+  margin: 0 0 1.25rem;
+  font-size: 1.55rem;
+  line-height: 1.65;
+}
+
+.ncais-participant-program p:last-child {
+  margin-bottom: 0;
+}
+
+.ncais-faculty-liaisons p {
+  margin-bottom: .5rem;
+}
+
+.ncais-opportunity-links {
+  padding: clamp(3.5rem, 6vw, 5.5rem) 1.5rem;
+  background: #f7f7f7;
+  text-align: center;
+}
+
+.ncais-opportunity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 120rem;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.ncais-opportunity-card {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid #ececef;
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 .4rem 1.5rem rgba(31, 42, 54, .07);
+  transition: box-shadow .2s ease, transform .2s ease;
+}
+
+.ncais-opportunity-card:hover {
+  box-shadow: 0 .8rem 2rem rgba(31, 42, 54, .14);
+  transform: translateY(-3px);
+}
+
+.ncais-opportunity-card a {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+}
+
+.ncais-opportunity-card img {
+  display: block;
+  width: 100%;
+  height: clamp(16rem, 22vw, 24rem);
+  object-fit: cover;
+}
+
+.ncais-opportunity-copy {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.ncais-opportunity-type {
+  margin-bottom: .5rem;
+  color: #ba0c2f;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: .08em;
+  line-height: 1.3;
+  text-transform: uppercase;
+}
+
+.ncais-opportunity-copy h3 {
+  margin-bottom: .8rem;
+  color: #252a30;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(2rem, 2.6vw, 2.8rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.ncais-opportunity-action {
+  margin-top: auto;
+  color: #ba0c2f;
+  font-size: 1.2rem;
+  font-weight: 700;
+  text-transform: uppercase;
 }
 
 #lower {
@@ -818,6 +1054,18 @@
   .about-mission {
     grid-template-columns: 1fr;
     gap: 2.5rem;
+  }
+
+  .ncais-opportunity-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ncais-fellowship-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ncais-faculty-departments {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .past-events-instagram {
@@ -860,6 +1108,14 @@
 @media (max-width: 600px) {
   .jumbotron {
     padding: 2.5rem 0;
+  }
+
+  .ncais-opportunity-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ncais-faculty-departments {
+    grid-template-columns: 1fr;
   }
 
   .past-events-instagram {
