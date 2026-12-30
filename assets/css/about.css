@@ -699,6 +699,23 @@
   padding: clamp(3.5rem, 6vw, 5.5rem) 0;
 }
 
+.ncais-fellowship-intro {
+  display: flex;
+  justify-content: center;
+  width: min(100% - 3rem, 110rem);
+  margin: 0 auto;
+  padding: clamp(3.5rem, 6vw, 6rem) 0;
+  text-align: center;
+}
+
+.ncais-fellowship-intro .about-mission-copy {
+  max-width: 90rem;
+}
+
+.ncais-fellowship-intro .about-eyebrow {
+  text-align: center;
+}
+
 .ncais-fellowship-details > .ncais-section-inner {
   width: min(100% - 3rem, 120rem);
   margin: 0 auto;
