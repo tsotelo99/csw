@@ -49,6 +49,14 @@
   font-size: 2.1rem;
 }
 
+.about-page,
+.about-page *,
+.jumbotron #page-title,
+.jumbotron #page-subtitle,
+.newberry-consortium-header-text {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
 #nav {
   background: #fff;
 }
