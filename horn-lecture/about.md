@@ -2,7 +2,7 @@
 title: About the C. Ruth and Calvin P. Horn Lecture
 layout: unm-base
 header-image: /assets/images/banners/red-canyon.jpg
-header-title: C. Ruth and Calvin P. Horn<br>Lecture
+header-title: C. Ruth and Calvin P. Horn Lecture
 header-text: A distinguished lecture series bringing leading voices in Western history and culture to the University of New Mexico.
 header-height: 24rem
 background-position: center 55%
