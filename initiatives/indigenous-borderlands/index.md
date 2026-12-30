@@ -18,7 +18,7 @@ css: initiatives.css
       <h2 id="borderlands-intro-title">Indigenous Borderlands in North America</h2>
     </div>
     <div class="initiative-detail-meta">
-      <p><strong>Dates</strong><span>Wednesday, November 2–Saturday, November 5, 2022</span></p>
+      <p><strong>Dates</strong><span>November 2 – 5, 2022</span></p>
       <p><strong>Location</strong><span>National Hispanic Cultural Center, Albuquerque, New Mexico</span></p>
     </div>
   </section>
