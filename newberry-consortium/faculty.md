@@ -1,8 +1,8 @@
 ---
-title: NCAIS Faculty Opportunities
+title: NCAIS Faculty
 layout: unm-base
 header-image: /assets/images/banners/bartlett-arizona.jpg
-header-title: NCAIS<br>Faculty Opportunities
+header-title: NCAIS Faculty
 header-text: Research, collaboration, and professional exchange for UNM faculty in Indigenous and American Indian studies.
 header-height: 24rem
 background-position: center 55%
@@ -16,9 +16,6 @@ css: about.css
       <h2 id="faculty-title">Professional exchange and research access</h2>
       <p>NCAIS connects UNM faculty with a wider scholarly community working in Indigenous history, Native studies, and borderlands.</p>
     </div>
-    <aside class="ncais-faculty-highlight">
-      <img class="ncais-faculty-image" src="{{ site.baseurl }}/assets/images/csw-images/andy-young-2.jpg" alt="Faculty and scholars in conversation amid Southwest scholarship">
-    </aside>
   </section>
 
   <section aria-labelledby="faculty-details-title" class="ncais-faculty-practice">

@@ -815,14 +815,21 @@
 }
 
 .ncais-faculty-intro {
-  display: grid;
-  grid-template-columns: minmax(0, 1.2fr) minmax(28rem, .8fr);
-  align-items: center;
-  gap: clamp(3rem, 7vw, 8rem);
+  display: flex;
+  justify-content: center;
   width: 100%;
   max-width: 120rem;
   margin: 0 auto;
   padding: clamp(4rem, 7vw, 7rem) 2rem;
+  text-align: center;
+}
+
+.ncais-faculty-intro .about-mission-copy {
+  max-width: 90rem;
+}
+
+.ncais-faculty-intro .about-eyebrow {
+  text-align: center;
 }
 
 .ncais-faculty-highlight {
