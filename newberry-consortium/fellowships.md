@@ -1,7 +1,7 @@
 ---
 title: NCAIS Fellowships
 layout: unm-base
-header-image: /assets/images/banners/red-canyon.jpg
+header-image: /assets/images/banners/warm-archival-research-room.png
 header-title: NCAIS Fellowships
 header-text: Support for graduate students and faculty pursuing research, teaching, and collaboration in Indigenous studies.
 header-height: 24rem
