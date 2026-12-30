@@ -391,13 +391,10 @@
 .instagram-post-card {
   min-width: 0;
   overflow: hidden;
-  border: 1px solid #d7b7bd;
-  border-top: .35rem solid #ba0c2f;
-  border-radius: .2rem;
+  border: .5rem solid #ba0c2f;
+  border-radius: 0;
   background: #fff;
-  box-shadow: 0 .35rem 1rem rgba(186, 12, 47, .09);
-  font-size: 1.2rem;
-  line-height: 1.45;
+  box-shadow: 0 .35rem 1rem rgba(186, 12, 47, .12);
   transition: box-shadow .2s ease, transform .2s ease;
 }
 
@@ -448,7 +445,7 @@
 
 .instagram-post-image {
   display: block;
-  height: clamp(22rem, 30vw, 28rem);
+  aspect-ratio: 1;
   overflow: hidden;
   background: #f3f1ed;
 }
